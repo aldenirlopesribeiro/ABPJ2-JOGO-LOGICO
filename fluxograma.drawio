@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36 Edg/144.0.0.0" version="29.3.8">
+  <diagram name="Página-1" id="fDDamGVqn5mVZ78Og8ih">
+    <mxGraphModel dx="2058" dy="1146" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cEMCCd-G9r-b_VtM-yTY-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="inicio" vertex="1">
+          <mxGeometry height="80" width="120" x="320" as="geometry" />
+        </mxCell>
+        <mxCell id="cEMCCd-G9r-b_VtM-yTY-2" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="100" width="70" x="345" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="cEMCCd-G9r-b_VtM-yTY-4" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;notch=0;" value="" vertex="1">
+          <mxGeometry height="70" width="100" x="440" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="cEMCCd-G9r-b_VtM-yTY-5" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="o computador escolhera um numero dentre os 33" vertex="1">
+          <mxGeometry height="60" width="120" x="330" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="cEMCCd-G9r-b_VtM-yTY-6" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="80" width="70" x="345" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="cEMCCd-G9r-b_VtM-yTY-7" edge="1" parent="1" source="cEMCCd-G9r-b_VtM-yTY-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=60;exitDy=49;exitPerimeter=0;entryX=0;entryY=0;entryDx=60;entryDy=21;entryPerimeter=0;" target="cEMCCd-G9r-b_VtM-yTY-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cEMCCd-G9r-b_VtM-yTY-9" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="100" width="70" x="550" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="cEMCCd-G9r-b_VtM-yTY-10" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="a cada tentativa o&lt;div&gt;programa informara se esta abaixo do numero escolhido o se esta acima&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="525" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="BguB4gul9Vu_Ry6lKKFy-1" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="o jogador tera 5 tentativas" vertex="1">
+          <mxGeometry height="60" width="120" x="530" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="BguB4gul9Vu_Ry6lKKFy-2" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="o jogo tera 33 numeros" vertex="1">
+          <mxGeometry height="80" width="80" x="340" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="BguB4gul9Vu_Ry6lKKFy-4" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;flipH=1;notch=0;legacyAnchorPoints=0;" value="" vertex="1">
+          <mxGeometry height="70" width="100" x="230" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="BguB4gul9Vu_Ry6lKKFy-5" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="caso o jogador erre o programa ira informar quantas tentativas o jogador ainda tem&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="BguB4gul9Vu_Ry6lKKFy-6" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="100" width="70" x="140" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="BguB4gul9Vu_Ry6lKKFy-7" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="a cada informacao de numeros de tentativa o jogador tera a opcao de continuar ou de parar" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="BguB4gul9Vu_Ry6lKKFy-8" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;notch=0;" value="" vertex="1">
+          <mxGeometry height="70" width="100" x="230" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="BguB4gul9Vu_Ry6lKKFy-10" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="se o jogador decidir parar print boa sorte da proxima vez" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="BguB4gul9Vu_Ry6lKKFy-11" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="se o jogador continuar e errar todas as tentativas print voce perdeu fim de jogo" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="BguB4gul9Vu_Ry6lKKFy-12" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="100" width="70" x="345" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="BguB4gul9Vu_Ry6lKKFy-13" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="100" width="70" x="344" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="BguB4gul9Vu_Ry6lKKFy-14" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="se o jogador acertar o numero correto print parabens voce ganhou&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="BguB4gul9Vu_Ry6lKKFy-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="fim de jogo" vertex="1">
+          <mxGeometry height="80" width="120" x="319" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="BguB4gul9Vu_Ry6lKKFy-16" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="100" width="70" x="345" y="930" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
